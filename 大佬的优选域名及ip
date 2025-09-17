@@ -1,0 +1,44 @@
+官方封堵1101错误后，传统部署方案已经失效！本期视频手把手教你：
+
+✅ 使用最新半混淆代码一键部署Workers节点  
+✅ 手动替换优选域名，延迟低至60ms  
+✅ 油管4K码率最高突破48万，ChatGPT/Netflix稳定可用  
+✅ 如何通过自定义域名防止节点被封  
+
+🔗 教程用到的工具/资源：
+
+Cloudflare官网：https://www.cloudflare.com  
+
+免费域名(dpdns)：https://domain.digitalplat.org
+
+dpdns域名注册教程：   • 【保姆级演示】🚀 免费节点搭建：us.kg免费版域名+ Cloudflare | Y...  
+
+甬哥GitHub项目地址：https://github.com/yonggekkk/Cloudfla...
+ 
+💡优选域名：
+ 
+Cloudflare官方：https://www.cloudflare.com/zh-cn/ips/
+
+低延时+高速：www.visa.cn
+
+秋名山大佬自建（源网站https://blog.qmsdh.com/index.php/arch...
+
+三网自适应： cf.877774.xyz
+
+中国电信：ct.877774.xyz
+中国移动：cmcc.877774.xyz
+中国联通：cu.877774.xyz
+
+💡Proxy IP：
+
+甬哥自建（源网站 https://ygkkk.blogspot.com/2023/07/cf...
+
+xjp.ygkkk.dpdns.org:17984（每天8:00-11:00、13:00-17:00、19:00-22:00可用）
+
+其他大佬Proxy IP（可能不定时失效）：
+
+tw.tp81.netlib.re:81
+
+[2001:19f0:4400:741f:5400:5ff:fe48:e517]
+
+kr.tp50000.netlib.re:50000
